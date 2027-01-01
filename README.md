@@ -8,6 +8,12 @@
 - **Project website:** [https://navspace.github.io/](https://navspace.github.io/)
 - **SNav-7b model weights:** [https://huggingface.co/TidalYang/SNav-7B]
 
+
+## 🏔️ Climb the Mountain of Spatial Intelligence in Navigation
+
+![Climb the NavSpace Summit](mountain.png)
+
+
 ## 📰 News
 
 **[2027-01-01]** GPT-6.3-Astra (`high`) achieves **48.06% / 50.48%** macro SR on all **1,228 NavSpace episodes** under the same two camera settings below, becoming the first model to cross the **50%** milestone.
