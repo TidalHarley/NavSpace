@@ -9,7 +9,32 @@
 - **SNav-7b model weights:** [https://huggingface.co/TidalYang/SNav-7B]
 
 ## 📰 News
-**[2026-10-22]** GPT-6.1-sol (`high`) achieves **30.83% / 35.27%** macro SR on all **1,228 NavSpace episodes** under the two camera settings below.
+
+**[2027-01-01]** GPT-6.3-Astra (`high`) achieves **48.06% / 50.48%** macro SR on all **1,228 NavSpace episodes** under the same two camera settings below, becoming the first model to cross the **50%** milestone.
+
+| **224×224 · HFOV 120°** | **SR (%) ↑** | **NE (m) ↓** | **OS (%) ↑** | **768×448 · HFOV 150°** | **SR (%) ↑** | **NE (m) ↓** | **OS (%) ↑** |
+|:---|---:|---:|---:|:---|---:|---:|---:|
+| Environment State | 53.00 | 2.724 | 61.50 | Environment State | **57.50** | **2.414** | **66.00** |
+| Space Structure | 33.50 | 2.866 | 51.50 | Space Structure | **37.50** | **2.763** | **55.00** |
+| Precise Movement | **63.18** | **1.965** | **68.66** | Precise Movement | 59.20 | 2.250 | 64.68 |
+| Viewpoint Shifting | 45.41 | 3.612 | 47.34 | Viewpoint Shifting | **48.79** | **3.213** | **50.72** |
+| Vertical Perception | **43.27** | 4.218 | 50.00 | Vertical Perception | **43.27** | **4.022** | **51.92** |
+| Spatial Relationship | 50.00 | 3.193 | 52.83 | Spatial Relationship | **56.60** | **3.007** | **58.96** |
+| **Macro Average** | 48.06 | 3.096 | 55.30 | **Macro Average** | **50.48** | **2.945** | **57.88** |
+
+**[2027-01-01]** GPT-6.2-Sol (`high`) achieves **42.84% / 45.66%** macro SR on all **1,228 NavSpace episodes** under the same two camera settings below.
+
+| **224×224 · HFOV 120°** | **SR (%) ↑** | **NE (m) ↓** | **OS (%) ↑** | **768×448 · HFOV 150°** | **SR (%) ↑** | **NE (m) ↓** | **OS (%) ↑** |
+|:---|---:|---:|---:|:---|---:|---:|---:|
+| Environment State | 46.50 | 2.960 | 54.50 | Environment State | **50.00** | **2.874** | **58.00** |
+| Space Structure | 32.00 | 3.138 | 47.50 | Space Structure | **33.50** | **2.984** | **50.00** |
+| Precise Movement | **66.17** | **1.763** | **71.14** | Precise Movement | 63.68 | 1.913 | 68.66 |
+| Viewpoint Shifting | 37.68 | 4.043 | 39.13 | Viewpoint Shifting | **43.96** | **3.658** | **45.89** |
+| Vertical Perception | 33.17 | 4.999 | 39.42 | Vertical Perception | **38.46** | **4.496** | **45.19** |
+| Spatial Relationship | 41.51 | 3.913 | 43.40 | Spatial Relationship | **44.34** | **3.659** | **45.75** |
+| **Macro Average** | 42.84 | 3.469 | 49.18 | **Macro Average** | **45.66** | **3.264** | **52.25** |
+
+**[2026-10-22]** GPT-6.1-Sol (`high`) achieves **30.83% / 35.27%** macro SR on all **1,228 NavSpace episodes** under the two camera settings below.
 
 | **224×224 · HFOV 120°** | **SR (%) ↑** | **NE (m) ↓** | **OS (%) ↑** | **768×448 · HFOV 150°** | **SR (%) ↑** | **NE (m) ↓** | **OS (%) ↑** |
 |:---|---:|---:|---:|:---|---:|---:|---:|
